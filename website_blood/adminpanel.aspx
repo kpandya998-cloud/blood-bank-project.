@@ -199,6 +199,9 @@
             <button type="button" class="bc-nav-link" data-page="requests">Blood Requests</button>
             <button type="button" class="bc-nav-link" data-page="users">Users</button>
 
+            <div class="bc-nav-section">Reports</div>
+            <a href="report.aspx" class="bc-nav-link">Reports</a>
+
             <div class="bc-nav-section">Account</div>
             <button type="button" class="bc-nav-link" data-page="settings">Settings</button>
         </div>
@@ -522,7 +525,7 @@
             var masterFooter = document.querySelector('footer');
             if (masterFooter) masterFooter.style.display = 'none';
 
-            var links = document.querySelectorAll('.bc-nav-link');
+            var links = document.querySelectorAll('button.bc-nav-link');
             var gotos = document.querySelectorAll('[data-goto]');
 
             function showPage(name) {
